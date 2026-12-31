@@ -1,0 +1,1074 @@
+{
+  "version": 1,
+  "users": [],
+  "sessions": [],
+  "categories": [
+    {
+      "id": "cat_outerwear",
+      "name": "Outerwear",
+      "slug": "outerwear",
+      "description": "Deconstructed trenches, architectural coats, and structured overshirts tailored for Dhaka winters.",
+      "imageUrl": "/src/assets/images/hero_detail_coat_1798719702784.jpg",
+      "sortOrder": 1,
+      "createdAt": "2026-12-13T10:15:00.000Z",
+      "updatedAt": "2026-12-31T12:28:23.653Z"
+    },
+    {
+      "id": "cat_knitwear",
+      "name": "Knitwear",
+      "slug": "knitwear",
+      "description": "Heavyweight ribbed crews and sculpted scarf-collar knits spun from breathable cotton-wool blends.",
+      "imageUrl": "/src/assets/images/product_knit_studio_1798719704503.jpg",
+      "sortOrder": 2,
+      "createdAt": "2026-12-13T10:15:00.000Z",
+      "updatedAt": "2026-12-31T12:28:23.653Z"
+    },
+    {
+      "id": "cat_streetwear",
+      "name": "Heavy Fleece",
+      "slug": "heavy-fleece",
+      "description": "480gsm boxy hoodies, washed fleece sets, and modular everyday streetwear essentials.",
+      "imageUrl": "/src/assets/images/product_hoodie_studio_1798719702871.jpg",
+      "sortOrder": 3,
+      "createdAt": "2026-12-15T10:15:00.000Z",
+      "updatedAt": "2026-12-31T12:28:23.653Z"
+    },
+    {
+      "id": "cat_tailoring",
+      "name": "Tailoring",
+      "slug": "tailoring",
+      "description": "Fluid wide-leg pleated trousers and relaxed linen blazers designed for effortless movement.",
+      "imageUrl": "/src/assets/images/hero_knit_editorial_1798719703098.jpg",
+      "sortOrder": 4,
+      "createdAt": "2026-12-15T10:15:00.000Z",
+      "updatedAt": "2026-12-31T12:28:23.653Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_trench_01",
+      "name": "Deconstructed Gabardine Trench",
+      "slug": "deconstructed-gabardine-trench",
+      "description": "Cut in a generous architectural silhouette from tightly woven water-repellent cotton gabardine. Features raw-edge storm flaps, dropped raglan shoulders, a detachable cinch belt, and horn-finish buttons. Engineered for effortless layering across transitional Dhaka seasons.",
+      "shortDescription": "Oversized cotton gabardine trench with raw-edge storm flaps.",
+      "sku": "MK-OT-001",
+      "categoryId": "cat_outerwear",
+      "regularPrice": 12500,
+      "salePrice": 9800,
+      "stockQuantity": 18,
+      "status": "published",
+      "isFeatured": true,
+      "collectionTag": "new_arrival",
+      "createdAt": "2026-12-29T10:15:00.000Z",
+      "updatedAt": "2026-12-31T12:28:23.653Z"
+    },
+    {
+      "id": "prod_hoodie_01",
+      "name": "480gsm Boxy Slate Hoodie",
+      "slug": "480gsm-boxy-slate-hoodie",
+      "description": "Our signature everyday streetwear hoodie crafted from dense 480gsm brushed organic cotton fleece. Double-lined structured hood without bulk, tonal cotton drawcords with brushed metal aglets, dropped shoulder seams, and reinforced ribbed cuffs built to hold their boxy drape.",
+      "shortDescription": "Heavyweight 480gsm brushed cotton fleece in washed charcoal slate.",
+      "sku": "MK-FL-002",
+      "categoryId": "cat_streetwear",
+      "regularPrice": 4800,
+      "salePrice": 3950,
+      "stockQuantity": 28,
+      "status": "published",
+      "isFeatured": true,
+      "collectionTag": "best_seller",
+      "createdAt": "2026-12-28T10:15:00.000Z",
+      "updatedAt": "2026-12-31T12:28:23.653Z"
+    },
+    {
+      "id": "prod_knit_01",
+      "name": "Ribbed Bone Fisherman Crew",
+      "slug": "ribbed-bone-fisherman-crew",
+      "description": "Knit in an expressive horizontal fisherman rib using an airy yet substantial cotton-merino yarn. Relaxed straight fit with wide-ribbed neckline, cuffs, and hem that softly frame wide trousers or layered shirting.",
+      "shortDescription": "Tactile horizontal-rib crewneck in unbleached cream bone.",
+      "sku": "MK-KN-003",
+      "categoryId": "cat_knitwear",
+      "regularPrice": 5400,
+      "salePrice": null,
+      "stockQuantity": 15,
+      "status": "published",
+      "isFeatured": true,
+      "collectionTag": "trending",
+      "createdAt": "2026-12-27T10:15:00.000Z",
+      "updatedAt": "2026-12-31T12:28:23.653Z"
+    },
+    {
+      "id": "prod_coat_02",
+      "name": "Belted Camel Atelier Coat",
+      "slug": "belted-camel-atelier-coat",
+      "description": "A statement wrap overcoat cut from brushed twill wool-blend cloth with crisp oversized notch lapels and a wide self-tie waist belt. Unlined inside with French-bound seams for clean fluid movement.",
+      "shortDescription": "Oversized belted camel wrap coat with wide architectural lapels.",
+      "sku": "MK-OT-004",
+      "categoryId": "cat_outerwear",
+      "regularPrice": 14900,
+      "salePrice": 12900,
+      "stockQuantity": 6,
+      "status": "published",
+      "isFeatured": true,
+      "collectionTag": "trending",
+      "createdAt": "2026-12-26T10:15:00.000Z",
+      "updatedAt": "2026-12-31T12:28:23.653Z"
+    },
+    {
+      "id": "prod_knit_02",
+      "name": "Sculpted Scarf-Collar Cable Knit",
+      "slug": "sculpted-scarf-collar-cable-knit",
+      "description": "Heavyweight cable-knit sweater integrated with a detachable ribbed wrap scarf collar. Designed to shift effortlessly between clean studio styling and full cold-weather structure.",
+      "shortDescription": "Chunky oatmeal cable knit with integrated wrap scarf collar.",
+      "sku": "MK-KN-005",
+      "categoryId": "cat_knitwear",
+      "regularPrice": 6800,
+      "salePrice": 5900,
+      "stockQuantity": 4,
+      "status": "published",
+      "isFeatured": false,
+      "collectionTag": "new_arrival",
+      "createdAt": "2026-12-25T10:15:00.000Z",
+      "updatedAt": "2026-12-31T12:28:23.653Z"
+    },
+    {
+      "id": "prod_trouser_01",
+      "name": "Double-Pleat Stone Tailored Trouser",
+      "slug": "double-pleat-stone-tailored-trouser",
+      "description": "Wide-leg tailored trousers anchored by deep forward double pleats, an extended tab waistband, and subtle cuffed hems. Woven from crisp mid-weight suiting fabric that drapes cleanly over boots or minimal sneakers.",
+      "shortDescription": "Fluid double-pleat wide-leg trousers in warm stone suiting.",
+      "sku": "MK-TL-006",
+      "categoryId": "cat_tailoring",
+      "regularPrice": 4600,
+      "salePrice": null,
+      "stockQuantity": 22,
+      "status": "published",
+      "isFeatured": false,
+      "collectionTag": "best_seller",
+      "createdAt": "2026-12-24T10:15:00.000Z",
+      "updatedAt": "2026-12-31T12:28:23.653Z"
+    },
+    {
+      "id": "prod_blazer_01",
+      "name": "Modular Raw-Linen Oversized Blazer",
+      "slug": "modular-raw-linen-oversized-blazer",
+      "description": "Unstructured single-breasted blazer tailored in heavyweight slub linen. Relaxed shoulders, generous welt pockets, and breathable half-lining engineered for humid coastal and urban climates.",
+      "shortDescription": "Breathable heavyweight slub linen blazer with relaxed shoulders.",
+      "sku": "MK-TL-007",
+      "categoryId": "cat_tailoring",
+      "regularPrice": 8900,
+      "salePrice": 7450,
+      "stockQuantity": 3,
+      "status": "published",
+      "isFeatured": true,
+      "collectionTag": "new_arrival",
+      "createdAt": "2026-12-30T10:15:00.000Z",
+      "updatedAt": "2026-12-31T12:28:23.653Z"
+    },
+    {
+      "id": "prod_hoodie_02",
+      "name": "Studio Essential Pullover — Draft",
+      "slug": "studio-essential-pullover-draft",
+      "description": "Upcoming capsule release featuring garment-dyed French terry fleece with subtle tonal seam piping. Pending final studio photography prior to storefront launch.",
+      "shortDescription": "Upcoming garment-dyed French terry capsule pullover.",
+      "sku": "MK-FL-008",
+      "categoryId": "cat_streetwear",
+      "regularPrice": 4200,
+      "salePrice": null,
+      "stockQuantity": 12,
+      "status": "draft",
+      "isFeatured": false,
+      "collectionTag": "standard",
+      "createdAt": "2026-12-30T10:15:00.000Z",
+      "updatedAt": "2026-12-31T12:28:23.653Z"
+    }
+  ],
+  "productImages": [
+    {
+      "id": "img_prod_trench_01_1",
+      "productId": "prod_trench_01",
+      "imageUrl": "/src/assets/images/product_trench_studio_1798719704613.jpg",
+      "publicId": "seed_prod_trench_01_1",
+      "altText": "Deconstructed Gabardine Trench front studio portrait",
+      "sortOrder": 0
+    },
+    {
+      "id": "img_prod_trench_01_2",
+      "productId": "prod_trench_01",
+      "imageUrl": "/src/assets/images/hero_detail_coat_1798719702784.jpg",
+      "publicId": "seed_prod_trench_01_2",
+      "altText": "Camel tailored coat fabric weave editorial detail",
+      "sortOrder": 1
+    },
+    {
+      "id": "img_prod_hoodie_01_1",
+      "productId": "prod_hoodie_01",
+      "imageUrl": "/src/assets/images/product_hoodie_studio_1798719702871.jpg",
+      "publicId": "seed_prod_hoodie_01_1",
+      "altText": "480gsm Boxy Slate Hoodie flat lay studio shot",
+      "sortOrder": 0
+    },
+    {
+      "id": "img_prod_hoodie_01_2",
+      "productId": "prod_hoodie_01",
+      "imageUrl": "/src/assets/images/hero_campaign_main_1798719703363.jpg",
+      "publicId": "seed_prod_hoodie_01_2",
+      "altText": "Maison Kala campaign lookbook styling",
+      "sortOrder": 1
+    },
+    {
+      "id": "img_prod_knit_01_1",
+      "productId": "prod_knit_01",
+      "imageUrl": "/src/assets/images/product_knit_studio_1798719704503.jpg",
+      "publicId": "seed_prod_knit_01_1",
+      "altText": "Ribbed Bone Fisherman Crew flat lay studio view",
+      "sortOrder": 0
+    },
+    {
+      "id": "img_prod_knit_01_2",
+      "productId": "prod_knit_01",
+      "imageUrl": "/src/assets/images/hero_knit_editorial_1798719703098.jpg",
+      "publicId": "seed_prod_knit_01_2",
+      "altText": "Oatmeal sculptural knitwear styled on model",
+      "sortOrder": 1
+    },
+    {
+      "id": "img_prod_coat_02_1",
+      "productId": "prod_coat_02",
+      "imageUrl": "/src/assets/images/hero_detail_coat_1798719702784.jpg",
+      "publicId": "seed_prod_coat_02_1",
+      "altText": "Belted Camel Atelier Coat editorial portrait",
+      "sortOrder": 0
+    },
+    {
+      "id": "img_prod_coat_02_2",
+      "productId": "prod_coat_02",
+      "imageUrl": "/src/assets/images/product_trench_studio_1798719704613.jpg",
+      "publicId": "seed_prod_coat_02_2",
+      "altText": "Studio full-length silhouette comparison",
+      "sortOrder": 1
+    },
+    {
+      "id": "img_prod_knit_02_1",
+      "productId": "prod_knit_02",
+      "imageUrl": "/src/assets/images/hero_knit_editorial_1798719703098.jpg",
+      "publicId": "seed_prod_knit_02_1",
+      "altText": "Sculpted Scarf-Collar Cable Knit full editorial view",
+      "sortOrder": 0
+    },
+    {
+      "id": "img_prod_knit_02_2",
+      "productId": "prod_knit_02",
+      "imageUrl": "/src/assets/images/product_knit_studio_1798719704503.jpg",
+      "publicId": "seed_prod_knit_02_2",
+      "altText": "Knit texture studio reference",
+      "sortOrder": 1
+    },
+    {
+      "id": "img_prod_trouser_01_1",
+      "productId": "prod_trouser_01",
+      "imageUrl": "/src/assets/images/hero_knit_editorial_1798719703098.jpg",
+      "publicId": "seed_prod_trouser_01_1",
+      "altText": "Double-Pleat Stone Tailored Trouser lookbook",
+      "sortOrder": 0
+    },
+    {
+      "id": "img_prod_trouser_01_2",
+      "productId": "prod_trouser_01",
+      "imageUrl": "/src/assets/images/hero_campaign_main_1798719703363.jpg",
+      "publicId": "seed_prod_trouser_01_2",
+      "altText": "Editorial ensemble wide trousers",
+      "sortOrder": 1
+    },
+    {
+      "id": "img_prod_blazer_01_1",
+      "productId": "prod_blazer_01",
+      "imageUrl": "/src/assets/images/hero_campaign_main_1798719703363.jpg",
+      "publicId": "seed_prod_blazer_01_1",
+      "altText": "Modular Raw-Linen Oversized Blazer campaign shot",
+      "sortOrder": 0
+    },
+    {
+      "id": "img_prod_blazer_01_2",
+      "productId": "prod_blazer_01",
+      "imageUrl": "/src/assets/images/hero_detail_coat_1798719702784.jpg",
+      "publicId": "seed_prod_blazer_01_2",
+      "altText": "Tailored lapel detail",
+      "sortOrder": 1
+    },
+    {
+      "id": "img_prod_hoodie_02_1",
+      "productId": "prod_hoodie_02",
+      "imageUrl": "/src/assets/images/product_hoodie_studio_1798719702871.jpg",
+      "publicId": "seed_prod_hoodie_02_1",
+      "altText": "Studio Essential Pullover sample photo",
+      "sortOrder": 0
+    }
+  ],
+  "productVariants": [
+    {
+      "id": "var_prod_trench_01_s_sand",
+      "productId": "prod_trench_01",
+      "size": "S",
+      "color": "Sand",
+      "sku": "MK-OT-001-S-SAN",
+      "stockQuantity": 3
+    },
+    {
+      "id": "var_prod_trench_01_s_camel",
+      "productId": "prod_trench_01",
+      "size": "S",
+      "color": "Camel",
+      "sku": "MK-OT-001-S-CAM",
+      "stockQuantity": 3
+    },
+    {
+      "id": "var_prod_trench_01_m_sand",
+      "productId": "prod_trench_01",
+      "size": "M",
+      "color": "Sand",
+      "sku": "MK-OT-001-M-SAN",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_trench_01_m_camel",
+      "productId": "prod_trench_01",
+      "size": "M",
+      "color": "Camel",
+      "sku": "MK-OT-001-M-CAM",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_trench_01_l_sand",
+      "productId": "prod_trench_01",
+      "size": "L",
+      "color": "Sand",
+      "sku": "MK-OT-001-L-SAN",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_trench_01_l_camel",
+      "productId": "prod_trench_01",
+      "size": "L",
+      "color": "Camel",
+      "sku": "MK-OT-001-L-CAM",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_trench_01_xl_sand",
+      "productId": "prod_trench_01",
+      "size": "XL",
+      "color": "Sand",
+      "sku": "MK-OT-001-XL-SAN",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_trench_01_xl_camel",
+      "productId": "prod_trench_01",
+      "size": "XL",
+      "color": "Camel",
+      "sku": "MK-OT-001-XL-CAM",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_hoodie_01_s_charcoal",
+      "productId": "prod_hoodie_01",
+      "size": "S",
+      "color": "Charcoal",
+      "sku": "MK-FL-002-S-CHA",
+      "stockQuantity": 3
+    },
+    {
+      "id": "var_prod_hoodie_01_s_obsidian",
+      "productId": "prod_hoodie_01",
+      "size": "S",
+      "color": "Obsidian",
+      "sku": "MK-FL-002-S-OBS",
+      "stockQuantity": 3
+    },
+    {
+      "id": "var_prod_hoodie_01_s_slate",
+      "productId": "prod_hoodie_01",
+      "size": "S",
+      "color": "Slate",
+      "sku": "MK-FL-002-S-SLA",
+      "stockQuantity": 3
+    },
+    {
+      "id": "var_prod_hoodie_01_m_charcoal",
+      "productId": "prod_hoodie_01",
+      "size": "M",
+      "color": "Charcoal",
+      "sku": "MK-FL-002-M-CHA",
+      "stockQuantity": 3
+    },
+    {
+      "id": "var_prod_hoodie_01_m_obsidian",
+      "productId": "prod_hoodie_01",
+      "size": "M",
+      "color": "Obsidian",
+      "sku": "MK-FL-002-M-OBS",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_hoodie_01_m_slate",
+      "productId": "prod_hoodie_01",
+      "size": "M",
+      "color": "Slate",
+      "sku": "MK-FL-002-M-SLA",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_hoodie_01_l_charcoal",
+      "productId": "prod_hoodie_01",
+      "size": "L",
+      "color": "Charcoal",
+      "sku": "MK-FL-002-L-CHA",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_hoodie_01_l_obsidian",
+      "productId": "prod_hoodie_01",
+      "size": "L",
+      "color": "Obsidian",
+      "sku": "MK-FL-002-L-OBS",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_hoodie_01_l_slate",
+      "productId": "prod_hoodie_01",
+      "size": "L",
+      "color": "Slate",
+      "sku": "MK-FL-002-L-SLA",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_hoodie_01_xl_charcoal",
+      "productId": "prod_hoodie_01",
+      "size": "XL",
+      "color": "Charcoal",
+      "sku": "MK-FL-002-XL-CHA",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_hoodie_01_xl_obsidian",
+      "productId": "prod_hoodie_01",
+      "size": "XL",
+      "color": "Obsidian",
+      "sku": "MK-FL-002-XL-OBS",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_hoodie_01_xl_slate",
+      "productId": "prod_hoodie_01",
+      "size": "XL",
+      "color": "Slate",
+      "sku": "MK-FL-002-XL-SLA",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_knit_01_s_bone",
+      "productId": "prod_knit_01",
+      "size": "S",
+      "color": "Bone",
+      "sku": "MK-KN-003-S-BON",
+      "stockQuantity": 3
+    },
+    {
+      "id": "var_prod_knit_01_s_oatmeal",
+      "productId": "prod_knit_01",
+      "size": "S",
+      "color": "Oatmeal",
+      "sku": "MK-KN-003-S-OAT",
+      "stockQuantity": 3
+    },
+    {
+      "id": "var_prod_knit_01_m_bone",
+      "productId": "prod_knit_01",
+      "size": "M",
+      "color": "Bone",
+      "sku": "MK-KN-003-M-BON",
+      "stockQuantity": 3
+    },
+    {
+      "id": "var_prod_knit_01_m_oatmeal",
+      "productId": "prod_knit_01",
+      "size": "M",
+      "color": "Oatmeal",
+      "sku": "MK-KN-003-M-OAT",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_knit_01_l_bone",
+      "productId": "prod_knit_01",
+      "size": "L",
+      "color": "Bone",
+      "sku": "MK-KN-003-L-BON",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_knit_01_l_oatmeal",
+      "productId": "prod_knit_01",
+      "size": "L",
+      "color": "Oatmeal",
+      "sku": "MK-KN-003-L-OAT",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_coat_02_s_camel",
+      "productId": "prod_coat_02",
+      "size": "S",
+      "color": "Camel",
+      "sku": "MK-OT-004-S-CAM",
+      "stockQuantity": 1
+    },
+    {
+      "id": "var_prod_coat_02_s_espresso",
+      "productId": "prod_coat_02",
+      "size": "S",
+      "color": "Espresso",
+      "sku": "MK-OT-004-S-ESP",
+      "stockQuantity": 1
+    },
+    {
+      "id": "var_prod_coat_02_m_camel",
+      "productId": "prod_coat_02",
+      "size": "M",
+      "color": "Camel",
+      "sku": "MK-OT-004-M-CAM",
+      "stockQuantity": 1
+    },
+    {
+      "id": "var_prod_coat_02_m_espresso",
+      "productId": "prod_coat_02",
+      "size": "M",
+      "color": "Espresso",
+      "sku": "MK-OT-004-M-ESP",
+      "stockQuantity": 1
+    },
+    {
+      "id": "var_prod_coat_02_l_camel",
+      "productId": "prod_coat_02",
+      "size": "L",
+      "color": "Camel",
+      "sku": "MK-OT-004-L-CAM",
+      "stockQuantity": 1
+    },
+    {
+      "id": "var_prod_coat_02_l_espresso",
+      "productId": "prod_coat_02",
+      "size": "L",
+      "color": "Espresso",
+      "sku": "MK-OT-004-L-ESP",
+      "stockQuantity": 1
+    },
+    {
+      "id": "var_prod_knit_02_s_oatmeal",
+      "productId": "prod_knit_02",
+      "size": "S",
+      "color": "Oatmeal",
+      "sku": "MK-KN-005-S-OAT",
+      "stockQuantity": 1
+    },
+    {
+      "id": "var_prod_knit_02_s_stone",
+      "productId": "prod_knit_02",
+      "size": "S",
+      "color": "Stone",
+      "sku": "MK-KN-005-S-STO",
+      "stockQuantity": 1
+    },
+    {
+      "id": "var_prod_knit_02_m_oatmeal",
+      "productId": "prod_knit_02",
+      "size": "M",
+      "color": "Oatmeal",
+      "sku": "MK-KN-005-M-OAT",
+      "stockQuantity": 1
+    },
+    {
+      "id": "var_prod_knit_02_m_stone",
+      "productId": "prod_knit_02",
+      "size": "M",
+      "color": "Stone",
+      "sku": "MK-KN-005-M-STO",
+      "stockQuantity": 1
+    },
+    {
+      "id": "var_prod_knit_02_l_oatmeal",
+      "productId": "prod_knit_02",
+      "size": "L",
+      "color": "Oatmeal",
+      "sku": "MK-KN-005-L-OAT",
+      "stockQuantity": 0
+    },
+    {
+      "id": "var_prod_knit_02_l_stone",
+      "productId": "prod_knit_02",
+      "size": "L",
+      "color": "Stone",
+      "sku": "MK-KN-005-L-STO",
+      "stockQuantity": 0
+    },
+    {
+      "id": "var_prod_trouser_01_28_stone",
+      "productId": "prod_trouser_01",
+      "size": "28",
+      "color": "Stone",
+      "sku": "MK-TL-006-28-STO",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_trouser_01_28_espresso",
+      "productId": "prod_trouser_01",
+      "size": "28",
+      "color": "Espresso",
+      "sku": "MK-TL-006-28-ESP",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_trouser_01_28_charcoal",
+      "productId": "prod_trouser_01",
+      "size": "28",
+      "color": "Charcoal",
+      "sku": "MK-TL-006-28-CHA",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_trouser_01_30_stone",
+      "productId": "prod_trouser_01",
+      "size": "30",
+      "color": "Stone",
+      "sku": "MK-TL-006-30-STO",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_trouser_01_30_espresso",
+      "productId": "prod_trouser_01",
+      "size": "30",
+      "color": "Espresso",
+      "sku": "MK-TL-006-30-ESP",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_trouser_01_30_charcoal",
+      "productId": "prod_trouser_01",
+      "size": "30",
+      "color": "Charcoal",
+      "sku": "MK-TL-006-30-CHA",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_trouser_01_32_stone",
+      "productId": "prod_trouser_01",
+      "size": "32",
+      "color": "Stone",
+      "sku": "MK-TL-006-32-STO",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_trouser_01_32_espresso",
+      "productId": "prod_trouser_01",
+      "size": "32",
+      "color": "Espresso",
+      "sku": "MK-TL-006-32-ESP",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_trouser_01_32_charcoal",
+      "productId": "prod_trouser_01",
+      "size": "32",
+      "color": "Charcoal",
+      "sku": "MK-TL-006-32-CHA",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_trouser_01_34_stone",
+      "productId": "prod_trouser_01",
+      "size": "34",
+      "color": "Stone",
+      "sku": "MK-TL-006-34-STO",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_trouser_01_34_espresso",
+      "productId": "prod_trouser_01",
+      "size": "34",
+      "color": "Espresso",
+      "sku": "MK-TL-006-34-ESP",
+      "stockQuantity": 1
+    },
+    {
+      "id": "var_prod_trouser_01_34_charcoal",
+      "productId": "prod_trouser_01",
+      "size": "34",
+      "color": "Charcoal",
+      "sku": "MK-TL-006-34-CHA",
+      "stockQuantity": 1
+    },
+    {
+      "id": "var_prod_blazer_01_s_olive",
+      "productId": "prod_blazer_01",
+      "size": "S",
+      "color": "Olive",
+      "sku": "MK-TL-007-S-OLI",
+      "stockQuantity": 1
+    },
+    {
+      "id": "var_prod_blazer_01_s_bone",
+      "productId": "prod_blazer_01",
+      "size": "S",
+      "color": "Bone",
+      "sku": "MK-TL-007-S-BON",
+      "stockQuantity": 1
+    },
+    {
+      "id": "var_prod_blazer_01_s_charcoal",
+      "productId": "prod_blazer_01",
+      "size": "S",
+      "color": "Charcoal",
+      "sku": "MK-TL-007-S-CHA",
+      "stockQuantity": 1
+    },
+    {
+      "id": "var_prod_blazer_01_m_olive",
+      "productId": "prod_blazer_01",
+      "size": "M",
+      "color": "Olive",
+      "sku": "MK-TL-007-M-OLI",
+      "stockQuantity": 0
+    },
+    {
+      "id": "var_prod_blazer_01_m_bone",
+      "productId": "prod_blazer_01",
+      "size": "M",
+      "color": "Bone",
+      "sku": "MK-TL-007-M-BON",
+      "stockQuantity": 0
+    },
+    {
+      "id": "var_prod_blazer_01_m_charcoal",
+      "productId": "prod_blazer_01",
+      "size": "M",
+      "color": "Charcoal",
+      "sku": "MK-TL-007-M-CHA",
+      "stockQuantity": 0
+    },
+    {
+      "id": "var_prod_blazer_01_l_olive",
+      "productId": "prod_blazer_01",
+      "size": "L",
+      "color": "Olive",
+      "sku": "MK-TL-007-L-OLI",
+      "stockQuantity": 0
+    },
+    {
+      "id": "var_prod_blazer_01_l_bone",
+      "productId": "prod_blazer_01",
+      "size": "L",
+      "color": "Bone",
+      "sku": "MK-TL-007-L-BON",
+      "stockQuantity": 0
+    },
+    {
+      "id": "var_prod_blazer_01_l_charcoal",
+      "productId": "prod_blazer_01",
+      "size": "L",
+      "color": "Charcoal",
+      "sku": "MK-TL-007-L-CHA",
+      "stockQuantity": 0
+    },
+    {
+      "id": "var_prod_blazer_01_xl_olive",
+      "productId": "prod_blazer_01",
+      "size": "XL",
+      "color": "Olive",
+      "sku": "MK-TL-007-XL-OLI",
+      "stockQuantity": 0
+    },
+    {
+      "id": "var_prod_blazer_01_xl_bone",
+      "productId": "prod_blazer_01",
+      "size": "XL",
+      "color": "Bone",
+      "sku": "MK-TL-007-XL-BON",
+      "stockQuantity": 0
+    },
+    {
+      "id": "var_prod_blazer_01_xl_charcoal",
+      "productId": "prod_blazer_01",
+      "size": "XL",
+      "color": "Charcoal",
+      "sku": "MK-TL-007-XL-CHA",
+      "stockQuantity": 0
+    },
+    {
+      "id": "var_prod_hoodie_02_m_slate",
+      "productId": "prod_hoodie_02",
+      "size": "M",
+      "color": "Slate",
+      "sku": "MK-FL-008-M-SLA",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_hoodie_02_m_black",
+      "productId": "prod_hoodie_02",
+      "size": "M",
+      "color": "Black",
+      "sku": "MK-FL-008-M-BLA",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_hoodie_02_l_slate",
+      "productId": "prod_hoodie_02",
+      "size": "L",
+      "color": "Slate",
+      "sku": "MK-FL-008-L-SLA",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_hoodie_02_l_black",
+      "productId": "prod_hoodie_02",
+      "size": "L",
+      "color": "Black",
+      "sku": "MK-FL-008-L-BLA",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_hoodie_02_xl_slate",
+      "productId": "prod_hoodie_02",
+      "size": "XL",
+      "color": "Slate",
+      "sku": "MK-FL-008-XL-SLA",
+      "stockQuantity": 2
+    },
+    {
+      "id": "var_prod_hoodie_02_xl_black",
+      "productId": "prod_hoodie_02",
+      "size": "XL",
+      "color": "Black",
+      "sku": "MK-FL-008-XL-BLA",
+      "stockQuantity": 2
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_seed_1",
+      "orderNumber": "MK-2026-1041",
+      "customerName": "Farhana Rahman",
+      "customerPhone": "+8801711223344",
+      "customerEmail": "farhana.r@example.com",
+      "shippingAddress": "House 24, Road 11, Banani, Dhaka 1213",
+      "city": "Dhaka",
+      "notes": "Call before delivery.",
+      "promoCode": "WELCOME10",
+      "subtotal": 9800,
+      "discount": 980,
+      "deliveryFee": 0,
+      "total": 8820,
+      "paymentMethod": "demo_bkash",
+      "paymentStatus": "demo_paid",
+      "orderStatus": "delivered",
+      "createdAt": "2026-12-26T14:15:00.000Z",
+      "updatedAt": "2026-12-27T18:15:00.000Z"
+    },
+    {
+      "id": "ord_seed_2",
+      "orderNumber": "MK-2026-1042",
+      "customerName": "Tanvir Ahmed",
+      "customerPhone": "+8801819556677",
+      "customerEmail": "tanvir.ahmed@example.com",
+      "shippingAddress": "Flat 4B, Road 27, Dhanmondi, Dhaka 1209",
+      "city": "Dhaka",
+      "notes": "",
+      "promoCode": null,
+      "subtotal": 7900,
+      "discount": 0,
+      "deliveryFee": 0,
+      "total": 7900,
+      "paymentMethod": "cod",
+      "paymentStatus": "unpaid",
+      "orderStatus": "shipped",
+      "createdAt": "2026-12-28T11:15:00.000Z",
+      "updatedAt": "2026-12-29T16:15:00.000Z"
+    },
+    {
+      "id": "ord_seed_3",
+      "orderNumber": "MK-2026-1043",
+      "customerName": "Nadia Karim",
+      "customerPhone": "+8801912334455",
+      "customerEmail": "nadia.k@example.com",
+      "shippingAddress": "18 Nasirabad Housing Society, Chattogram 4209",
+      "city": "Chattogram",
+      "notes": "Gift wrap requested.",
+      "promoCode": "DHAKA500",
+      "subtotal": 5400,
+      "discount": 500,
+      "deliveryFee": 150,
+      "total": 5050,
+      "paymentMethod": "demo_card",
+      "paymentStatus": "demo_paid",
+      "orderStatus": "processing",
+      "createdAt": "2026-12-29T15:15:00.000Z",
+      "updatedAt": "2026-12-30T10:15:00.000Z"
+    },
+    {
+      "id": "ord_seed_4",
+      "orderNumber": "MK-2026-1044",
+      "customerName": "Rafiqul Islam",
+      "customerPhone": "+8801755889900",
+      "customerEmail": "rafiq.islam@example.com",
+      "shippingAddress": "Sector 7, Road 19, Uttara, Dhaka 1230",
+      "city": "Dhaka",
+      "notes": "",
+      "promoCode": null,
+      "subtotal": 12900,
+      "discount": 0,
+      "deliveryFee": 0,
+      "total": 12900,
+      "paymentMethod": "cod",
+      "paymentStatus": "unpaid",
+      "orderStatus": "pending",
+      "createdAt": "2026-12-30T13:15:00.000Z",
+      "updatedAt": "2026-12-30T13:15:00.000Z"
+    },
+    {
+      "id": "ord_seed_5",
+      "orderNumber": "MK-2026-1045",
+      "customerName": "Samira Chowdhury",
+      "customerPhone": "+8801611447788",
+      "customerEmail": "samira.c@example.com",
+      "shippingAddress": "Road 62, Gulshan 2, Dhaka 1212",
+      "city": "Dhaka",
+      "notes": "Evening delivery preferred.",
+      "promoCode": null,
+      "subtotal": 3950,
+      "discount": 0,
+      "deliveryFee": 80,
+      "total": 4030,
+      "paymentMethod": "demo_bkash",
+      "paymentStatus": "demo_paid",
+      "orderStatus": "pending",
+      "createdAt": "2026-12-31T09:15:00.000Z",
+      "updatedAt": "2026-12-31T09:15:00.000Z"
+    }
+  ],
+  "orderItems": [
+    {
+      "id": "oi_1",
+      "orderId": "ord_seed_1",
+      "productId": "prod_trench_01",
+      "variantId": null,
+      "productName": "Deconstructed Gabardine Trench",
+      "productSku": "MK-OT-001",
+      "productImage": "/src/assets/images/product_trench_studio_1798719704613.jpg",
+      "size": "M",
+      "color": "Sand",
+      "unitPrice": 9800,
+      "quantity": 1,
+      "lineTotal": 9800
+    },
+    {
+      "id": "oi_2",
+      "orderId": "ord_seed_2",
+      "productId": "prod_hoodie_01",
+      "variantId": null,
+      "productName": "480gsm Boxy Slate Hoodie",
+      "productSku": "MK-FL-002",
+      "productImage": "/src/assets/images/product_hoodie_studio_1798719702871.jpg",
+      "size": "L",
+      "color": "Charcoal",
+      "unitPrice": 3950,
+      "quantity": 2,
+      "lineTotal": 7900
+    },
+    {
+      "id": "oi_3",
+      "orderId": "ord_seed_3",
+      "productId": "prod_knit_01",
+      "variantId": null,
+      "productName": "Ribbed Bone Fisherman Crew",
+      "productSku": "MK-KN-003",
+      "productImage": "/src/assets/images/product_knit_studio_1798719704503.jpg",
+      "size": "S",
+      "color": "Bone",
+      "unitPrice": 5400,
+      "quantity": 1,
+      "lineTotal": 5400
+    },
+    {
+      "id": "oi_4",
+      "orderId": "ord_seed_4",
+      "productId": "prod_coat_02",
+      "variantId": null,
+      "productName": "Belted Camel Atelier Coat",
+      "productSku": "MK-OT-004",
+      "productImage": "/src/assets/images/hero_detail_coat_1798719702784.jpg",
+      "size": "M",
+      "color": "Camel",
+      "unitPrice": 12900,
+      "quantity": 1,
+      "lineTotal": 12900
+    },
+    {
+      "id": "oi_5",
+      "orderId": "ord_seed_5",
+      "productId": "prod_hoodie_01",
+      "variantId": null,
+      "productName": "480gsm Boxy Slate Hoodie",
+      "productSku": "MK-FL-002",
+      "productImage": "/src/assets/images/product_hoodie_studio_1798719702871.jpg",
+      "size": "M",
+      "color": "Slate",
+      "unitPrice": 3950,
+      "quantity": 1,
+      "lineTotal": 3950
+    }
+  ],
+  "storeSettings": {
+    "id": "default",
+    "storeName": "Maison Kāla",
+    "tagline": "Architectural Streetwear & Modular Tailoring",
+    "logoText": "MAISON KĀLA",
+    "announcementText": "Complimentary Dhaka delivery on orders over ৳5,000 · Demo storefront (no real charges)",
+    "email": "hello@maisonkala.demo",
+    "phone": "+880 1700-000000",
+    "address": "Banani Road 11, Dhaka 1213, Bangladesh",
+    "facebookUrl": "https://www.facebook.com/profile.php?id=61586248266945",
+    "instagramUrl": "https://www.instagram.com/",
+    "whatsappUrl": "https://wa.me/8801700000000",
+    "currencyCode": "BDT",
+    "currencySymbol": "৳",
+    "deliveryFeeDhaka": 80,
+    "deliveryFeeOutside": 150,
+    "freeDeliveryThreshold": 5000,
+    "updatedAt": "2026-12-31T12:28:23.653Z"
+  },
+  "apiTokens": [],
+  "apiRequestLogs": [
+    {
+      "tokenId": null,
+      "tokenName": null,
+      "method": "GET",
+      "path": "/api/v1/products",
+      "statusCode": 401,
+      "ip": "127.0.0.1",
+      "durationMs": 1,
+      "id": "log_8f280b11-8",
+      "createdAt": "2026-12-31T12:28:25.205Z"
+    },
+    {
+      "tokenId": null,
+      "tokenName": null,
+      "method": "GET",
+      "path": "/api/v1/products",
+      "statusCode": 401,
+      "ip": "127.0.0.1",
+      "durationMs": 2,
+      "id": "log_55420c74-d",
+      "createdAt": "2026-12-31T12:28:25.187Z"
+    }
+  ],
+  "adminActivityLogs": [],
+  "newsletterSubscribers": [],
+  "contactMessages": []
+}

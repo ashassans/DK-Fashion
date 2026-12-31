@@ -1,0 +1,119 @@
+{
+  "name": "Maison Kala - Telegram Product & Order Bot",
+  "nodes": [
+    {
+      "id": "node_tg_trigger",
+      "name": "Telegram Trigger",
+      "type": "n8n-nodes-base.telegramTrigger",
+      "typeVersion": 1.1,
+      "position": [200, 300],
+      "parameters": {
+        "updates": ["message", "callback_query"]
+      }
+    },
+    {
+      "id": "node_verify_admin",
+      "name": "Verify Telegram Admin ID",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [440, 300],
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{ String($json.message?.from?.id || $json.callback_query?.from?.id || '') }}",
+              "operation": "equals",
+              "value2": "={{ String($env.TELEGRAM_ADMIN_ID) }}"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "node_state_router",
+      "name": "Route Command & Draft State",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [700, 260],
+      "parameters": {
+        "jsCode": "const store = $getWorkflowStaticData('global');\nstore.drafts = store.drafts || {};\nconst msg = $json.message || {};\nconst chatId = String(msg.chat?.id || $json.callback_query?.message?.chat?.id || '');\nconst text = String(msg.text || '').trim();\n\n// Supported commands: /start, /help, /addproduct, /done, /cancel, /products, /product, /orders, /order, /stats\nlet action = 'unknown';\nif (text.startsWith('/start') || text.startsWith('/help')) action = 'help';\nelse if (text.startsWith('/stats')) action = 'stats';\nelse if (text.startsWith('/orders')) action = 'orders';\nelse if (text.startsWith('/products')) action = 'products';\nelse if (text.startsWith('/addproduct')) {\n  store.drafts[chatId] = { step: 'name', images: [] };\n  action = 'ask_next';\n} else if (text.startsWith('/cancel')) {\n  delete store.drafts[chatId];\n  action = 'cancelled';\n} else if (text.startsWith('/done') && store.drafts[chatId]) {\n  action = 'finalize_product';\n} else if (msg.photo && store.drafts[chatId]) {\n  action = 'upload_photo';\n} else if (store.drafts[chatId]) {\n  action = 'collect_field';\n}\n\nreturn [{ json: { chatId, text, action, draft: store.drafts[chatId] || null, photo: msg.photo ? msg.photo[msg.photo.length - 1] : null } }];"
+      }
+    },
+    {
+      "id": "node_upload_image",
+      "name": "POST /api/v1/uploads",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [980, 140],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.STORE_API_BASE_URL }}/api/v1/uploads",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "parameterType": "formBinaryData",
+              "name": "file",
+              "inputDataFieldName": "data"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "node_create_product",
+      "name": "POST /api/v1/products",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [980, 320],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.STORE_API_BASE_URL }}/api/v1/products",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.payload) }}"
+      }
+    },
+    {
+      "id": "node_stats",
+      "name": "GET /api/v1/dashboard/stats",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [980, 480],
+      "parameters": {
+        "method": "GET",
+        "url": "={{ $env.STORE_API_BASE_URL }}/api/v1/dashboard/stats",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth"
+      }
+    },
+    {
+      "id": "node_reply",
+      "name": "Telegram Reply",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [1260, 300],
+      "parameters": {
+        "chatId": "={{ $json.chatId }}",
+        "text": "={{ $json.replyText }}"
+      }
+    }
+  ],
+  "connections": {
+    "Telegram Trigger": {
+      "main": [[{ "node": "Verify Telegram Admin ID", "type": "main", "index": 0 }]]
+    },
+    "Verify Telegram Admin ID": {
+      "main": [[{ "node": "Route Command & Draft State", "type": "main", "index": 0 }], []]
+    }
+  },
+  "settings": { "executionOrder": "v1" },
+  "meta": {
+    "note": "Configure TELEGRAM_BOT_TOKEN, TELEGRAM_ADMIN_ID, STORE_API_BASE_URL, and HTTP Header Auth Bearer token inside your external n8n instance."
+  }
+}

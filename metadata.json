@@ -1,0 +1,6 @@
+{
+  "name": "Maison Kāla — Editorial Streetwear Storefront & API",
+  "description": "Demo luxury streetwear e-commerce storefront in BDT (৳) with an admin dashboard and secure REST API for external n8n and Telegram automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
